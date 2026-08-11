@@ -1,0 +1,735 @@
+﻿id_registro,toponimo_fuente,lugar_mtn25,municipio_actual,provincia_actual,categoria_paisaje_historico
+1,Cartaya,No aplica,Cartaya,Huelva,No clasificable
+2,Hinojos,No aplica,Hinojos,Huelva,No clasificable
+3,Hinojos,No aplica,Hinojos,Huelva,No clasificable
+4,Coto de Doñana,Doñana,Almonte,Huelva,Paisaje asociado a la propiedad
+5,Monte del Castellar,No aplica,Castellar de la Frontera,Cádiz,No clasificable
+6,Jimena,No aplica,Jimena de la Frontera,Cádiz,No clasificable
+7,Ojén,Dehesa de Ojén,Los Barrios,Cádiz,Paisaje agroforestal
+8,Monte del Castellar,No aplica,Castellar de la Frontera,Cádiz,No clasificable
+9,Jimena,No aplica,Jimena de la Frontera,Cádiz,No clasificable
+10,Ojén,Dehesa de Ojén,Los Barrios,Cádiz,Paisaje agroforestal
+11,Monte del Castellar,No aplica,Castellar de la Frontera,Cádiz,No clasificable
+12,Jimena,No aplica,Jimena de la Frontera,Cádiz,No clasificable
+13,Ojén,Dehesa de Ojén,Los Barrios,Cádiz,Paisaje agroforestal
+14,Palancar,El Palancar,Los Barrios,Cádiz,Paisaje forestal
+15,Argamasilla,La Argamasilla,Algeciras,Cádiz,No clasificable
+16,Ojén,Dehesa de Ojén,Los Barrios,Cádiz,Paisaje agroforestal
+17,Palancar,El Palancar,Los Barrios,Cádiz,Paisaje forestal
+18,Los Barrios del Campo,No aplica,Los Barrios,Cádiz,No clasificable
+19,Jimena,No aplica,Jimena de la Frontera,Cádiz,No clasificable
+20,Alcalá de los Gasules,No aplica,Alcalá de los Gazules,Cádiz,No clasificable
+21,Monte del Castellar,No aplica,Castellar de la Frontera,Cádiz,No clasificable
+22,Almoraima Vaja,La Almoraima,Castellar de la Frontera,Cádiz,Paisaje asociado a la propiedad
+23,Almoraima Alta,La Almoraima,Castellar de la Frontera,Cádiz,Paisaje asociado a la propiedad
+24,Palancar,El Palancar,Los Barrios,Cádiz,Paisaje forestal
+25,Rincón,no identificado,Los Barrios,Cádiz,Paisaje orográfico/topográfico
+26,Jimena,No aplica,Jimena de la Frontera,Cádiz,No clasificable
+27,Monte de la Zarza,no identificado,Jimena de la Frontera,Cádiz,Paisaje forestal
+28,Alcalá de los Gasules,No aplica,Alcalá de los Gazules,Cádiz,No clasificable
+29,Jerez,No aplica,Jerez de la Frontera,Cádiz,No clasificable
+30,Sitio del Soto de Roma,Soto de Roma,Illora,Granada,Paisaje asociado a la propiedad
+31,Monte de Zafarraya,Campo de Zafarraya,Zafarraya,Granada,Paisaje forestal
+32,Monte de Zafarraya,Campo de Zafarraya,Zafarraya,Granada,Paisaje forestal
+33,Monte de Zafarraya,Campo de Zafarraya,Zafarraya,Granada,Paisaje forestal
+34,Monte de Zafarraya,Campo de Zafarraya,Zafarraya,Granada,Paisaje forestal
+35,Montes de Casares,No aplica,Casares,Málaga,No clasificable
+36,Pinzapal de Ronda,Pinsapar de Ronda,Ronda,Málaga,Paisaje forestal
+37,Robledad de la ciudad de Ronda,Cortijo del Robledal,Ronda,Málaga,Paisaje forestal
+38,Montes de los Alazores,Alazores,Loja,Granada,Paisaje forestal
+39,Montes de Gausín,No aplica,Gaucín,Málaga,No clasificable
+40,Monte de la Zarza,no identificado,Genalguacil,Málaga,Paisaje forestal
+41,Venta de Arvite,no identificado,No identificado,Málaga,Paisaje asociado a la propiedad
+42,Venta del Mellado,Venta Baja,Alcaucín,Málaga,Paisaje asociado a la propiedad
+43,Monte de Cartarejo,El Castillejo,Alfarnate,Málaga,Paisaje forestal
+44,Monte de Mangones,Tres Mogotes,Loja,Granada,Paisaje forestal
+45,Monte de los Hilos,Arroyo de los Hilos,Gaucín,Málaga,Paisaje forestal
+46,Coto de Venarrabal,No aplica,Benarrabá,Málaga,Paisaje asociado a la propiedad
+47,Monte de Robledad,Fuente del  Robledal,Alhama,Granada,Paisaje forestal
+48,Montes de los Alazores,Alazores,Loja,Granada,Paisaje forestal
+49,Puerto de Albucar,Puerto de Albucar,Cómpeta,Málaga,Paisaje orográfico/topográfico
+50,Montes de Gausín,No aplica,Gaucín,Málaga,No clasificable
+51,Montes de Cortes,No aplica,Cortes de la Frontera,Málaga,No clasificable
+52,Marrufo,Dehesa de Marrufo,Jerez de la Frontera,Cádiz,Paisaje agroforestal
+52,Marrufo,no identificado,Jerez de la Frontera,Cádiz,No clasificable
+53,Jimena,No aplica,Jimena de la Frontera,Cádiz,No clasificable
+54,Montes de Cortes,No aplica,Cortes de la Frontera,Málaga,No clasificable
+55,Cortijo de  Carranque,Casa de Carranque,Coín,Málaga,Paisaje asociado a la propiedad
+56,Guaro,No aplica,Guaro,Málaga,No clasificable
+57,Hoyo de Arboto,Hoyo del Bote,Istán,Málaga,Paisaje orográfico/topográfico
+58,Sierra de Jobo,Sierra de Jobo,Villanueva del Rosário,Málaga,Paisaje orográfico/topográfico
+59,Monte de Zafarraya,Campo de Zafarraya,Zafarraya,Málaga,Paisaje forestal
+60,Sauceda,La Sauceda,Cortes de la Frontera,Málaga,Paisaje forestal
+61,El Navazo,El Navazo,Alfarnate,Málaga,Paisaje agroforestal
+62,Chiclana,No aplica,Chiclana de la Frontera,Cádiz,No clasificable
+63,Chiclana,No aplica,Chiclana de la Frontera,Cádiz,No clasificable
+64,Benahú,Dehesa de Benahú,Jerez de la Frontera,Cádiz,Paisaje agroforestal
+65,Jarda,Dehesa de la Jarda,Jerez de la Frontera,Cádiz,Paisaje agroforestal
+66,Barranco de la Fantasma,La Fantasma,Jerez de la Frontera,Cádiz,Paisaje orográfico/topográfico
+67,La Jardilla,La Jardilla,Jerez de la Frontera,Cádiz,No clasificable
+68,Garganta de Millán,Millán,Jerez de la Frontera,Cádiz,Paisaje hidrográfico
+69,Campo de las Encinas,Campo de las Encinas,Grazalema,Cádiz,Paisaje forestal
+70,Monte del Boyar,El Boyal,Grazalema,Cádiz,Paisaje agroforestal
+71,Chorreadero,Chorreadero,Zahara de la Sierra,Cádiz,Paisaje hidrográfico
+72,Vegas de Juan Peon,Las Vegas,Prado del Rey,Cádiz,Paisaje agroforestal
+73,Moracha Alta,La Moracha,Alcalá de los Gazules,Cádiz,No clasificable
+74,Sauceda,La Sauceda,Cortes de la Frontera,Málaga,Paisaje forestal
+75,Bañuelos,Roza de Bañuelos,Cortes de la Frontera,Málaga,Paisaje agroforestal
+76,Monte del Berrueco,El Berrueco,Cortes de la Frontera,Málaga,Paisaje forestal
+77,Puerto de las Encinas,Puerto de la Encina,Cortes de la Frontera,Málaga,Paisaje orográfico/topográfico
+78,Santa María de Guadalupe,No aplica,El Bosque,Cádiz,No clasificable
+79,El Enimigo,Cerro del Enimigo,Jerez de la Frontera,Cádiz,Paisaje orográfico/topográfico
+80,El Palero,Arroyo del Palerillo Bajo,Jerez de la Frontera,Cádiz,Paisaje hidrográfico
+81,Marrufo,Dehesa de Marrufo,Jerez de la Frontera,Cádiz,Paisaje agroforestal
+81,Marrufo,no identificado,Jerez de la Frontera,Cádiz,No clasificable
+82,Ronda,No aplica,Ronda,Málaga,No clasificable
+83,Castellar,No aplica,Castellar de la Frontera,Cádiz,No clasificable
+84,Dehesa de Alcalá del Valle,No aplica,Alcalá del Valle,Cádiz,Paisaje agroforestal
+85,Santa María de Guadalupe,No aplica,El Bosque,Cádiz,No clasificable
+86,Ubrique,No aplica,Ubrique,Cádiz,No clasificable
+87,Ronda,No aplica,Ronda,Málaga,No clasificable
+88,Sauceda,La Sauceda,Cortes de la Frontera,Málaga,Paisaje forestal
+89,Xerez,No aplica,Jerez de la Frontera,Cádiz,No clasificable
+90,Benahú,Dehesa de Benahú,Jerez de la Frontera,Cádiz,Paisaje agroforestal
+91,Marrufo,Dehesa de Marrufo,Jerez de la Frontera,Cádiz,Paisaje agroforestal
+91,Marrufo,no identificado,Jerez de la Frontera,Cádiz,No clasificable
+92,Dehesa de Pasada Blanca,Dehesa de Pasada Blanca,Jerez de la Frontera,Cádiz,Paisaje agroforestal
+93,Dehesa del Tomillo,Los Tomillos,Alcalá del Valle,Cádiz,Paisaje agroforestal
+94,Atrera,Atrera,Arcos de la Frontera,Cádiz,No clasificable
+95,Esparragosilla,La Esparragosilla,Benaocaz,Cádiz,Paisaje agroforestal
+96,Mesquitilla,La Mezquitilla,Benaocaz,Cádiz,No clasificable
+97,El Navazo,El Navazo,Grazalema,Cádiz,Paisaje agroforestal
+98,Hoya del Pinar,El Pinar,Grazalema,Cádiz,Paisaje orográfico/topográfico
+99,Cardela,Cardela,Ubrique,Cádiz,Paisaje asociado a la propiedad
+100,El Canchal,El Canchal,Zahara de la Sierra,Cádiz,Paisaje orográfico/topográfico
+101,Puerto de Argamazón,Puerto del Argamazón,Zahara de la Sierra,Cádiz,Paisaje orográfico/topográfico
+102,La Jardilla,La Jardilla,Jerez de la Frontera,Cádiz,No clasificable
+103,Gamín,Dehesa de Gamí,Jerez de la Frontera,Cádiz,Paisaje agroforestal
+104,Dehesa de la Goleta,La Goleta,Jimena de la Frontera,Cádiz,Paisaje agroforestal
+105,Cavezadas del Guadarranque,Río Guardarranque,Cortes de la Frontera,Málaga,Paisaje hidrográfico
+106,Buqueos de Pulga,Loma de la Pulga,Cortes de la Frontera,Málaga,Paisaje orográfico/topográfico
+107,El Palancón,Casas del Palancar,Cortes de la Frontera,Málaga,Paisaje forestal
+108,El Gamero,Casa del Gamero,Cortes de la Frontera,Málaga,Paisaje asociado a la propiedad
+109,Dehesa de la Hoya de la Muger,Fuente de la Hoya de la Mujer,Cortes de la Frontera,Málaga,Paisaje agroforestal
+110,Diego Duro,Casa de Diego Duro,Cortes de la Frontera,Málaga,Paisaje asociado a la propiedad
+111,Breña de la Jara,"Cerro de Breña Honda,",Jerez de la Frontera,Cádiz,Paisaje orográfico/topográfico
+112,Dehesa de la Granadilla,La Granadilla,Jimena de la Frontera,Cádiz,Paisaje agroforestal
+113,Garganta de la Tala,La Mogea de la Tala,Alcalá de los Gazules,Cádiz,Paisaje hidrográfico
+114,Dehesa de Nava Matrera,Dehesa de Navamatrera,Castellar de la Frontera,Cádiz,Paisaje agroforestal
+115,Dehesa de Boyar,La Boyal,Castellar de la Frontera,Cádiz,Paisaje agroforestal
+116,Baldíos de Jimena,No aplica,Jimena de la Frontera,Cádiz,Paisaje asociado a la propiedad
+117,Dehesa de Buenas Noches,Buenas Noches Vieja,Jimena de la Frontera,Cádiz,Paisaje agroforestal
+118,Dehesa de Juncoso,El Juncoso,Arcos de la Frontera,Cádiz,Paisaje agroforestal
+119,Loma de la Peña,Loma de la Peña,Jimena de la Frontera,Cádiz,Paisaje orográfico/topográfico
+120,Los Gavilanes,Los Gavilanes,Jimena de la Frontera,Cádiz,No clasificable
+121,Lentiscal,El Lentiscar,Jimena de la Frontera,Cádiz,Paisaje silvestre
+122,Tronco,no identificado,Jimena de la Frontera,Cádiz,No clasificable
+123,Moros,no identificado,Jimena de la Frontera,Cádiz,No clasificable
+124,Lajuela,no identificado,Jimena de la Frontera,Cádiz,No clasificable
+125,Monte de la Zarza,no identificado,Jimena de la Frontera,Cádiz,Paisaje forestal
+126,Sierra de Jerez,No aplica,Jerez de la Frontera,Cádiz,No clasificable
+127,Dehesa Vollar,Dehesa Boyal,Almonte,Huelva,Paisaje agroforestal
+128,Dehesa de la Parrilla,Cortijo de la Parrilla,Almonte,Huelva,Paisaje agroforestal
+128,Dehesa de la Parrilla,Dehesa de la Parrilla,Almonte,Huelva,Paisaje agroforestal
+129,Dehesa de Remuñana,Dehesa de Romuñana,Bollullos Par del Condado,Huelva,Paisaje agroforestal
+130,Dehesa de Montañina,La Montañina,Bollullos Par del Condado,Huelva,Paisaje agroforestal
+131,Dehesa de Paternina,Dehesa de Paternina,Chucena,Huelva,Paisaje agroforestal
+132,Dehesa de Genil,Hacienda de Genis,Chucena,Huelva,Paisaje agroforestal
+133,Dehesa de Torralba,Hacienda de Torralba,Chucena,Huelva,Paisaje agroforestal
+134,Dehesa Vollar,Dehesa Boyal,Hinojos,Huelva,Paisaje agroforestal
+135,Dehesa de Garruchena,Dehesa de Garruchena,Hinojos,Huelva,Paisaje agroforestal
+136,Dehesa de Torre de Quadros,Dehesa de Torrecuadros,Hinojos,Huelva,Paisaje agroforestal
+137,Dehesa de Boyar de  Rusiana,Las Vaquerizas,Rociana del Condado,Huelva,Paisaje agroforestal
+138,Dehesa de Purchena,Dehesa de Purchena,Villalba del Alcor,Huelva,Paisaje agroforestal
+139,Quema,Cortijo de Quema,Aznalcázar,Sevilla,Paisaje asociado a la propiedad
+140,Dehesa de Charena,Charenas,Aznalcázar,Sevilla,Paisaje agroforestal
+141,Dehesa de Venacazon / Boyal de Venacazon,La Dehesilla,Benacazón,Sevilla,Paisaje agroforestal
+142,Dehesa de Venaxiar,Benajiar,Bollullos de la Mitación,Sevilla,Paisaje agroforestal
+143,Dehesa de Molino de los Zéspedes,No aplica,Carrión de los Céspedes,Sevilla,Paisaje agroforestal
+144,Dehesa de Collera,Collera,Huévar,Sevilla,Paisaje agroforestal
+145,Dehesa de Espechilla,Dehesa de Espechilla,Huévar,Sevilla,Paisaje agroforestal
+146,Dehesa de Lerena,Dehesa de Lerena,Huévar,Sevilla,Paisaje agroforestal
+147,Dehesa de Robaina,Cerro de Robaina,Pilas,Sevilla,Paisaje agroforestal
+148,Dehesa de Pilas,Dehesa de Pilas,Pilas,Sevilla,Paisaje agroforestal
+149,Dehesa de Santillan,Santillán,Pilas,Sevilla,Paisaje agroforestal
+150,Crespín,Crispín,Sanlúcar la Mayor,Sevilla,No clasificable
+151,Lopas,Dehesa de Lopaz,Umbrete,Sevilla,Paisaje agroforestal
+152,Dehesa de Chillas,Cortijo de Chilla,Villamanrique de la Condesa,Sevilla,Paisaje agroforestal
+152,Dehesa de Chillas,Cortijo de Chillas,Villamanrique de la Condesa,Sevilla,Paisaje agroforestal
+153,Dehesa de Gato,El Gato,Villamanrique de la Condesa,Sevilla,Paisaje agroforestal
+153,Dehesa de Gato,Gato,Villamanrique de la Condesa,Sevilla,Paisaje agroforestal
+154,Chucena,No aplica,Chucena,Sevilla,No clasificable
+155,Almonte,No aplica,Almonte,Huelva,No clasificable
+156,Almonte,No aplica,Almonte,Huelva,No clasificable
+157,Almonte,No aplica,Almonte,Huelva,No clasificable
+158,Almonte,No aplica,Almonte,Huelva,No clasificable
+159,Almonte,No aplica,Almonte,Huelva,No clasificable
+160,Hinojos,No aplica,Hinojos,Huelva,No clasificable
+161,Hinojos,No aplica,Hinojos,Huelva,No clasificable
+162,Dehesa de Torre de Palencia,no identificado,Huelva,Huelva,Paisaje agroforestal
+162,Dehesa de Torre de Palencia,No aplica,Huelva,Huelva,Paisaje agroforestal
+163,Benacazón,No aplica,Benacazón,Sevilla,No clasificable
+164,Gelo,Dehesa de Gelo,Benacazón,Sevilla,Paisaje agroforestal
+165,Dehesa de Torres,Las Torres,Benacazón,Sevilla,Paisaje agroforestal
+166,Dehesa de Torres,Las Torres,Benacazón,Sevilla,Paisaje agroforestal
+167,Torre de las Arcas,Torre de las Arcas,Bollullos de la Mitación,Sevilla,Paisaje asociado a la propiedad
+168,Espartinas,Espartinas,Espartinas,Sevilla,Paisaje silvestre
+169,Huevar,No aplica,Huévar,Sevilla,No clasificable
+170,Pilas,No aplica,Pilas,Sevilla,No clasificable
+171,Pilas,No aplica,Pilas,Sevilla,No clasificable
+172,Pilas,No aplica,Pilas,Sevilla,No clasificable
+173,Umbrete,No aplica,Umbrete,Sevilla,No clasificable
+174,Umbrete,No aplica,Umbrete,Sevilla,No clasificable
+175,Umbrete,No aplica,Umbrete,Sevilla,No clasificable
+176,Villa Nueva del Ariscal,No aplica,Villa Nueva del Ariscal,Sevilla,No clasificable
+177,Utrera,No aplica,Utrera,Sevilla,No clasificable
+178,Utrera,No aplica,Utrera,Sevilla,No clasificable
+179,Tocina,No aplica,Tocina,Sevilla,No clasificable
+180,Dehesa de Céspedes y Molinos,No aplica,Carrión de los Céspedes,Sevilla,Paisaje agroforestal
+181,Almonte,No aplica,Almonte,Huelva,No clasificable
+182,Almonte,No aplica,Almonte,Huelva,No clasificable
+183,Bollullos,No aplica,Bollullos Par del Condado,Huelva,No clasificable
+184,Almonte,No aplica,Almonte,Huelva,No clasificable
+185,Chucena,No aplica,Chucena,Huelva,No clasificable
+186,Hinojos,No aplica,Hinojos,Huelva,No clasificable
+187,Hinojos,No aplica,Hinojos,Huelva,No clasificable
+188,Benacazón,No aplica,Benacazón,Sevilla,No clasificable
+189,Umbrete,No aplica,Umbrete,Sevilla,No clasificable
+190,Dehesa de Remuñana,Dehesa de Romuñana,Bollullos Par del Condado,Huelva,Paisaje agroforestal
+191,Dehesa de Aljobar,Casa de Aljóbar,Aznalcázar,Sevilla,Paisaje agroforestal
+192,Dehesa de Benacazón,La Dehesilla,Benacazón,Sevilla,Paisaje agroforestal
+193,Dehesa de Torres,Las Torres,Benacazón,Sevilla,Paisaje agroforestal
+194,Dehesa de Espechilla,Dehesa de Espechilla,Huévar,Sevilla,Paisaje agroforestal
+195,Dehesa de Lerena,Dehesa de Lerena,Huévar,Sevilla,Paisaje agroforestal
+196,Dehesa de Robaina,Cerro de Robaina,Pilas,Sevilla,Paisaje agroforestal
+197,Dehesa de Santillán,Santillán,Pilas,Sevilla,Paisaje agroforestal
+198,Dehesa de Chillas,Cortijo de Chilla,Villamanrique de la Condesa,Sevilla,Paisaje agroforestal
+198,Dehesa de Chillas,Cortijo de Chillas,Villamanrique de la Condesa,Sevilla,Paisaje agroforestal
+199,Dehesa de Gato,El Gato,Villamanrique de la Condesa,Sevilla,Paisaje agroforestal
+199,Dehesa de Gato,Gato,Villamanrique de la Condesa,Sevilla,Paisaje agroforestal
+200,El Caosso,El Cadoso,Carmona,Sevilla,No clasificable
+201,El Corso,El Corzo,Carmona,Sevilla,No clasificable
+202,Zelada,La Celada,Carmona,Sevilla,Paisaje orográfico/topográfico
+203,Mojin,La Mohína,Carmona,Sevilla,No clasificable
+204,Pinal de la Plata,La Plata,Carmona,Sevilla,Paisaje forestal
+205,Las Corchas,Las Corchas,Carmona,Sevilla,Paisaje orográfico/topográfico
+206,Los Graneros,Los Graneros,Carmona,Sevilla,Paisaje agroforestal
+207,Olivares,Los Olivos,Carmona,Sevilla,Paisaje agroforestal
+208,Ventanas,Los Ventanales,Carmona,Sevilla,Paisaje orográfico/topográfico
+209,Miraflores,Miraflores,Carmona,Sevilla,Paisaje silvestre
+210,Menina,Medina,Carmona,Sevilla,Paisaje asociado a la propiedad
+211,Palma Gallarda,Palma Gallarda,Carmona,Sevilla,Paisaje asociado a la propiedad
+212,Pozo del Zierbo,Pozo Dulce,Carmona,Sevilla,Paisaje hidrográfico
+213,Suerte del Saltillo,Suerte del Marqués,Carmona,Sevilla,Paisaje asociado a la propiedad
+214,Villa Gordo,Villa Gordo,Carmona,Sevilla,Paisaje asociado a la propiedad
+215,Suerte de Quintanilla,Quintanilla,Alcalá de Guadaíra,Sevilla,Paisaje asociado a la propiedad
+216,Linde de Remuñana,Dehesa de Remuñana,Bollullos Par del Condado,Huelva,Paisaje agroforestal
+217,Genis,Hacienda de Genis,Chucena,Huelva,Paisaje asociado a la propiedad
+218,Dehesa de Torralba,Hacienda de Torralba,Chucena,Huelva,Paisaje agroforestal
+219,Torre de Quadros,Dehesa de Torrecuadros,Hinojos,Huelva,Paisaje agroforestal
+220,Garruchena,Dehesa de Garruchena,Hinojos,Huelva,Paisaje agroforestal
+221,Dehesa de Lerena,Dehesa de Lerena,Huévar,Sevilla,Paisaje agroforestal
+222,Umbrete,No aplica,Umbrete,Sevilla,No clasificable
+223,Seresuela de Humbrete,No aplica,Umbrete,Sevilla,No clasificable
+224,Balzequilla,No aplica,Aznalcóllar,Sevilla,No clasificable
+225,Chaparral,Chaparral,Aznalcóllar,Sevilla,Paisaje forestal
+225,Chaparral,El Chaparral,Aznalcóllar,Sevilla,Paisaje forestal
+226,Dehesa de Alosno,Dehesa Boyal,Alosno,Huelva,Paisaje agroforestal
+227,La Tiessa,La Tiesa,Alosno,Huelva,Paisaje orográfico/topográfico
+228,Dehesa de el Zerro,Dehesa de Abajo,El Cerro de Andévalo,Huelva,Paisaje agroforestal
+229,Dehesa de San Bartolomé,Dehesa Boyal,San Bartolomé de la Torre,Huelva,Paisaje agroforestal
+230,Dehesa de Valberde del Camino,Dehesa de los Machos,Valverde del Camino,Huelva,Paisaje agroforestal
+231,Dehesa de las Cruces,No aplica,Villanueva de las Cruces,Huelva,Paisaje agroforestal
+232,Dehesa de Montanina,La Montañina,Bollullos Par del Condado,Huelva,Paisaje agroforestal
+233,Boyal de Vonares,Dehesas,Bonares,Huelva,Paisaje agroforestal
+234,Dehesa de Paternina,Dehesa de Paternina,Chucena,Huelva,Paisaje agroforestal
+235,Gradillos,Los Pradillos,Chucena,Huelva,Paisaje agroforestal
+236,Dehesa de Garruchena,Dehesa de Garruchena,Hinojos,Huelva,Paisaje agroforestal
+237,Dehesa de Torre de Quadros,Dehesa de Torrecuadros,Hinojos,Huelva,Paisaje agroforestal
+238,Dehesa de Luzena,Camino de la Dehesa,Lucena del Puerto,Huelva,Paisaje agroforestal
+239,El Bosque,No aplica,Lucena del Puerto,Huelva,No clasificable
+240,Dehesa de Pormedias,No aplica,Lucena del Puerto,Huelva,Paisaje agroforestal
+241,Alcornocal,Alcornocal,Niebla,Huelva,Paisaje forestal
+242,Ruissa,La Ruiza,Niebla,Huelva,No clasificable
+243,Vera de Pedro Cano,Vera de Pedro Cano,Niebla,Huelva,Paisaje asociado a la propiedad
+244,Dehesa de Boyar de  Rusiana,Las Vaquerizas,Rociana del Condado,Huelva,Paisaje agroforestal
+245,El Rosal,El Rosalejo,Rociana del Condado,Huelva,Paisaje silvestre
+246,Dehesa de Trigueros,Dehesa de Arriba,Trigueros,Huelva,Paisaje agroforestal
+247,Labradillo,Los Labradillos,Trigueros,Huelva,Paisaje agroforestal
+248,Dehesa de Purchena,Dehesa de Purchena,Villalba del Alcor,Huelva,Paisaje agroforestal
+249,Boyal de Villa Rassa,Dehesa Boyal,Villarrasa,Huelva,Paisaje agroforestal
+250,Dehesa del Río,Dehesa de Santa María del Río,Villarrasa,Huelva,Paisaje agroforestal
+251,Armuña,La Almuñia,La Granada del Río Tinto,Huelva,Paisaje agroforestal
+252,Los Millares,Los Millares,Gibraleón,Huelva,No clasificable
+253,Candón,Cándon,San Juan del Puerto,Huelva,Paisaje orográfico/topográfico
+254,Toconal,El Toconal,San Juan del Puerto,Huelva,Paisaje forestal
+255,Dehesa de la Iguera,No aplica,Higuera de la Sierra,Sevilla,Paisaje agroforestal
+256,Santa Olaia,Santa Olalla del Cala,Santa Olalla del Cala,Sevilla,No clasificable
+257,Espossas,Dehesa de las Esposas,Zufre,Huelva,Paisaje agroforestal
+258,Jaramilla,Dehesa del Jarramilla,Zufre,Huelva,Paisaje agroforestal
+259,Gelo,Dehesa de Gelo,Benacazón,Sevilla,Paisaje agroforestal
+260,Dehesa de Collera,Collera,Huévar,Sevilla,Paisaje agroforestal
+261,Dehesa de Lerena,Dehesa de Lerena,Huévar,Sevilla,Paisaje agroforestal
+262,Dehesa de Espechilla,Dehesa de Espechilla,Huévar,Sevilla,Paisaje agroforestal
+263,Dehesa de Robaina,Cerro de Robaina,Pilas,Sevilla,Paisaje agroforestal
+264,Crespín,Crispín,Sanlúcar la Mayor,Sevilla,No clasificable
+265,Los Molares,No aplica,Los Molares,Sevilla,No clasificable
+266,Arroyo del Moro,Arroyo del Moro,Utrera,Sevilla,Paisaje hidrográfico
+267,Arroyo del Puerco,Arroyo del Puerco,Utrera,Sevilla,Paisaje hidrográfico
+268,Arroyo del Puerco,Arroyo del Puerco,Utrera,Sevilla,Paisaje hidrográfico
+269,Boca Dulce,No aplica,Utrera,Sevilla,No clasificable
+270,Cortijera,Cortijera,Utrera,Sevilla,Paisaje asociado a la propiedad
+271,La Montañesa,Cortijo de la Montañesa,Utrera,Sevilla,Paisaje orográfico/topográfico
+272,Vera Cruz,Cortijo de Veracruz,Utrera,Sevilla,Paisaje asociado a la propiedad
+273,El Molino,El Molino,Utrera,Sevilla,Paisaje agroforestal
+274,La Lombarda,La Lombarda,Utrera,Sevilla,No clasificable
+275,La Nobenera,La Novenera,Utrera,Sevilla,No clasificable
+276,La Nobenera,La Novenera,Utrera,Sevilla,No clasificable
+277,La Thenienta,La Tenienta,Utrera,Sevilla,No clasificable
+278,Posteruelos,Posteruelos,Utrera,Sevilla,No clasificable
+280,Recuero,El Recuero,Utrera,Sevilla,No clasificable
+281,Recuero,El Recuero,Utrera,Sevilla,No clasificable
+282,San Gines,San Ginés,Utrera,Sevilla,No clasificable
+283,La Zierba,Hacienda de la Cierva,Carmona,Sevilla,Paisaje asociado a la propiedad
+284,Pantorilla,Pantorilla,Carmona,Sevilla,No clasificable
+285,Monte de los Peregrinos,No aplica,Carmona,Sevilla,Paisaje forestal
+286,Salvador Díaz,Salvador Díaz,Alcalá de Guadaíra,Sevilla,No clasificable
+287,Chaparral,Chaparral,Aznalcóllar,Sevilla,Paisaje forestal
+287,Chaparral,El Chaparral,Aznalcóllar,Sevilla,Paisaje forestal
+288,Dehesa de Castillo de las Guardas,Dehesa del Castillo,El Castillo de las Guardas,Sevilla,Paisaje agroforestal
+289,Dehesa de Algarrobo,No aplica,El Garrobo,Sevilla,Paisaje agroforestal
+290,Almonte,No aplica,Almonte,Huelva,No clasificable
+291,Dehesa de Torre de Palencia,no identificado,Huelva,Huelva,Paisaje agroforestal
+292,Barranco,Barranco,El Castillo de las Guardas,Sevilla,Paisaje orográfico/topográfico
+293,La Suerte del Valle,La Suerte,El Castillo de las Guardas,Sevilla,Paisaje asociado a la propiedad
+294,Los Cercados,Los Cercados,El Castillo de las Guardas,Sevilla,Paisaje asociado a la propiedad
+295,San Julian,Valdejulian,El Castillo de las Guardas,Sevilla,No clasificable
+296,Balcargado,Valquemado,El Castillo de las Guardas,Sevilla,Paisaje orográfico/topográfico
+297,Moguer,No aplica,Moguer,Huelva,No clasificable
+298,Almonte,No aplica,Almonte,Huelva,No clasificable
+299,Almonte,No aplica,Almonte,Huelva,No clasificable
+300,Almonte,No aplica,Almonte,Huelva,No clasificable
+301,Almonte,No aplica,Almonte,Huelva,No clasificable
+302,Almonte,No aplica,Almonte,Huelva,No clasificable
+303,Almonte,No aplica,Almonte,Huelva,No clasificable
+304,Almonte,No aplica,Almonte,Huelva,No clasificable
+305,Almonte,No aplica,Almonte,Huelva,No clasificable
+306,Almonte,No aplica,Almonte,Huelva,No clasificable
+307,Almonte,No aplica,Almonte,Huelva,No clasificable
+308,Almonte,No aplica,Almonte,Huelva,No clasificable
+309,Almonte,No aplica,Almonte,Huelva,No clasificable
+310,Almonte,No aplica,Almonte,Huelva,No clasificable
+311,Almonte,No aplica,Almonte,Huelva,No clasificable
+312,Almonte,No aplica,Almonte,Huelva,No clasificable
+313,Almonte,No aplica,Almonte,Huelva,No clasificable
+314,Almonte,No aplica,Almonte,Huelva,No clasificable
+315,Almonte,No aplica,Almonte,Huelva,No clasificable
+316,Almonte,No aplica,Almonte,Huelva,No clasificable
+317,Almonte,No aplica,Almonte,Huelva,No clasificable
+318,Hinojos,No aplica,Hinojos,Huelva,No clasificable
+319,Hinojos,No aplica,Hinojos,Huelva,No clasificable
+320,Hinojos,No aplica,Hinojos,Huelva,No clasificable
+321,Hinojos,No aplica,Hinojos,Huelva,No clasificable
+322,Hinojos,No aplica,Hinojos,Huelva,No clasificable
+323,Hinojos,No aplica,Hinojos,Huelva,No clasificable
+324,Hinojos,No aplica,Hinojos,Huelva,No clasificable
+325,Hinojos,No aplica,Hinojos,Huelva,No clasificable
+326,Hinojos,No aplica,Hinojos,Huelva,No clasificable
+327,Hinojos,No aplica,Hinojos,Huelva,No clasificable
+328,Hinojos,No aplica,Hinojos,Huelva,No clasificable
+329,Hinojos,No aplica,Hinojos,Huelva,No clasificable
+330,Hinojos,No aplica,Hinojos,Huelva,No clasificable
+331,Hinojos,No aplica,Hinojos,Huelva,No clasificable
+332,Hinojos,No aplica,Hinojos,Huelva,No clasificable
+333,Hinojos,No aplica,Hinojos,Huelva,No clasificable
+334,Hinojos,No aplica,Hinojos,Huelva,No clasificable
+335,Aznalcázar,No aplica,Aznalcázar,Huelva,No clasificable
+336,Aznalcázar,No aplica,Aznalcázar,Huelva,No clasificable
+337,Aznalcázar,No aplica,Aznalcázar,Huelva,No clasificable
+338,Aznalcázar,No aplica,Aznalcázar,Huelva,No clasificable
+339,Aznalcázar,No aplica,Aznalcázar,Huelva,No clasificable
+340,Aznalcázar,No aplica,Aznalcázar,Huelva,No clasificable
+341,Aznalcázar,No aplica,Aznalcázar,Huelva,No clasificable
+342,Aznalcázar,No aplica,Aznalcázar,Huelva,No clasificable
+343,Dehesa de Venaxiar,Benajiar,Bollullos de la Mitación,Huelva,Paisaje agroforestal
+344,Torrequemada,Torrequemada,Gelves,Huelva,Paisaje asociado a la propiedad
+345,Umbrete,No aplica,Umbrete,Sevilla,No clasificable
+346,Utrera,No aplica,Utrera,Sevilla,No clasificable
+347,Utrera,No aplica,Utrera,Sevilla,No clasificable
+348,Utrera,No aplica,Utrera,Sevilla,No clasificable
+349,Utrera,No aplica,Utrera,Sevilla,No clasificable
+350,Utrera,No aplica,Utrera,Sevilla,No clasificable
+351,Utrera,No aplica,Utrera,Sevilla,No clasificable
+352,Utrera,No aplica,Utrera,Sevilla,No clasificable
+353,Utrera,No aplica,Utrera,Sevilla,No clasificable
+354,Utrera,No aplica,Utrera,Sevilla,No clasificable
+355,Utrera,No aplica,Utrera,Sevilla,No clasificable
+356,Utrera,No aplica,Utrera,Sevilla,No clasificable
+357,Utrera,No aplica,Utrera,Sevilla,No clasificable
+358,Utrera,No aplica,Utrera,Sevilla,No clasificable
+359,Utrera,No aplica,Utrera,Sevilla,No clasificable
+360,Utrera,No aplica,Utrera,Sevilla,No clasificable
+361,Utrera,No aplica,Utrera,Sevilla,No clasificable
+362,Utrera,No aplica,Utrera,Sevilla,No clasificable
+363,Utrera,No aplica,Utrera,Sevilla,No clasificable
+364,Utrera,No aplica,Utrera,Sevilla,No clasificable
+365,Utrera,No aplica,Utrera,Sevilla,No clasificable
+366,Utrera,No aplica,Utrera,Sevilla,No clasificable
+367,Utrera,No aplica,Utrera,Sevilla,No clasificable
+368,Utrera,No aplica,Utrera,Sevilla,No clasificable
+369,Utrera,No aplica,Utrera,Sevilla,No clasificable
+370,Utrera,No aplica,Utrera,Sevilla,No clasificable
+371,Utrera,No aplica,Utrera,Sevilla,No clasificable
+372,Utrera,No aplica,Utrera,Sevilla,No clasificable
+373,Utrera,No aplica,Utrera,Sevilla,No clasificable
+374,Utrera,No aplica,Utrera,Sevilla,No clasificable
+375,Utrera,No aplica,Utrera,Sevilla,No clasificable
+376,Utrera,No aplica,Utrera,Sevilla,No clasificable
+377,Utrera,No aplica,Utrera,Sevilla,No clasificable
+378,Utrera,No aplica,Utrera,Sevilla,No clasificable
+379,Utrera,No aplica,Utrera,Sevilla,No clasificable
+380,Utrera,No aplica,Utrera,Sevilla,No clasificable
+381,Utrera,No aplica,Utrera,Sevilla,No clasificable
+382,Utrera,No aplica,Utrera,Sevilla,No clasificable
+383,Utrera,No aplica,Utrera,Sevilla,No clasificable
+384,Utrera,No aplica,Utrera,Sevilla,No clasificable
+385,Utrera,No aplica,Utrera,Sevilla,No clasificable
+386,Utrera,No aplica,Utrera,Sevilla,No clasificable
+387,Utrera,No aplica,Utrera,Sevilla,No clasificable
+388,Utrera,No aplica,Utrera,Sevilla,No clasificable
+389,Utrera,No aplica,Utrera,Sevilla,No clasificable
+390,Utrera,No aplica,Utrera,Sevilla,No clasificable
+391,Utrera,No aplica,Utrera,Sevilla,No clasificable
+392,Utrera,No aplica,Utrera,Sevilla,No clasificable
+393,Utrera,No aplica,Utrera,Sevilla,No clasificable
+394,Utrera,No aplica,Utrera,Sevilla,No clasificable
+395,Utrera,No aplica,Utrera,Sevilla,No clasificable
+396,Marchena,No aplica,Marchena,Sevilla,No clasificable
+397,Marchena,No aplica,Marchena,Sevilla,No clasificable
+398,Marchena,No aplica,Marchena,Sevilla,No clasificable
+399,Marchena,No aplica,Marchena,Sevilla,No clasificable
+400,Marchena,No aplica,Marchena,Sevilla,No clasificable
+401,Marchena,No aplica,Marchena,Sevilla,No clasificable
+402,Marchena,No aplica,Marchena,Sevilla,No clasificable
+403,Paradas,No aplica,Paradas,Sevilla,No clasificable
+404,Paradas,No aplica,Paradas,Sevilla,No clasificable
+405,Paradas,No aplica,Paradas,Sevilla,No clasificable
+406,Paradas,No aplica,Paradas,Sevilla,No clasificable
+407,Paradas,No aplica,Paradas,Sevilla,No clasificable
+408,Paradas,No aplica,Paradas,Sevilla,No clasificable
+409,Arahal,No aplica,Arahal,Sevilla,No clasificable
+410,Dos Hermanas,No aplica,Dos Hermanas,Sevilla,No clasificable
+411,Dos Hermanas,No aplica,Dos Hermanas,Sevilla,No clasificable
+412,Dos Hermanas,No aplica,Dos Hermanas,Sevilla,No clasificable
+413,Dos Hermanas,No aplica,Dos Hermanas,Sevilla,No clasificable
+414,Sevilla,No aplica,Sevilla,Sevilla,No clasificable
+415,Sevilla,No aplica,Sevilla,Sevilla,No clasificable
+416,Sevilla,No aplica,Sevilla,Sevilla,No clasificable
+417,Sevilla,No aplica,Sevilla,Sevilla,No clasificable
+418,Sevilla,No aplica,Sevilla,Sevilla,No clasificable
+419,Sevilla,No aplica,Sevilla,Sevilla,No clasificable
+420,Tocina,No aplica,Tocina,Sevilla,No clasificable
+421,Dehesa de la Parrilla,Cortijo de la Parrilla,Cala,Sevilla,Paisaje agroforestal
+421,Dehesa de la Parrilla,Dehesa de la Parrilla,Cala,Sevilla,Paisaje agroforestal
+422,Almonte,No aplica,Almonte,Huelva,No clasificable
+423,Utrera,No aplica,Utrera,Sevilla,No clasificable
+424,Dehesa de San Bartolomé,Dehesa Boyal,San Bartolomé de la Torre,Huelva,Paisaje agroforestal
+425,Dehesa de Alosno,Dehesa Boyal,Alosno,Huelva,Paisaje agroforestal
+426,La Dehesa,La Dehesa,El Real de la Jara,Sevilla,Paisaje agroforestal
+427,Dehesa de Remuñana,Dehesa de Romuñana,Bollullos Par del Condado,Huelva,Paisaje agroforestal
+428,Dehesa de Montanina,La Montañina,Bollullos Par del Condado,Huelva,Paisaje agroforestal
+429,Dehesa de Paternina,Dehesa de Paternina,Chucena,Huelva,Paisaje agroforestal
+430,Dehesa de Garruchena,Dehesa de Garruchena,Hinojos,Huelva,Paisaje agroforestal
+431,Dehesa de Torre de Quadros,Dehesa de Torrecuadros,Hinojos,Huelva,Paisaje agroforestal
+432,Cala,No aplica,Cala,Huelva,No clasificable
+433,Cala,No aplica,Cala,Huelva,No clasificable
+434,Cala,No aplica,Cala,Huelva,No clasificable
+435,Cala,No aplica,Cala,Huelva,No clasificable
+436,Santa Olalla del Cala,No aplica,Santa Olalla del Cala,Huelva,No clasificable
+437,Cañada,Cañada de los Charcos,Santa Olalla del Cala,Huelva,Paisaje orográfico/topográfico
+438,Zerro del Almendro,Cerro del Almendro,Santa Olalla del Cala,Huelva,Paisaje orográfico/topográfico
+439,Espossas,Dehesa de las Esposas,Zufre,Huelva,Paisaje agroforestal
+440,Jarama,Dehesa del Jarama,Zufre,Huelva,Paisaje agroforestal
+441,Dehesa de Aljobar,Casa de Aljóbar,Aznalcázar,Sevilla,Paisaje agroforestal
+442,Los Molinos,Cortijo de los Molinos,Aznalcázar,Sevilla,Paisaje agroforestal
+443,Torres,Hacienda de Torres,Aznalcázar,Sevilla,Paisaje asociado a la propiedad
+444,Dehesa de Venacazon,La Dehesilla,Benacazón,Sevilla,Paisaje agroforestal
+445,Gelo,Dehesa de Gelo,Benacazón,Sevilla,Paisaje agroforestal
+446,Rebujena la Alta,Rebujena Alta,Bollullos de la Mitación,Sevilla,No clasificable
+447,Dehesa de Collera,Collera,Huévar,Sevilla,Paisaje agroforestal
+448,Dehesa de Lerena,Dehesa de Lerena,Huévar,Sevilla,Paisaje agroforestal
+449,Puñana,Dehesa de Puyana,La Puebla del Río,Sevilla,Paisaje agroforestal
+450,Dehesa de Robaina,Cerro de Robaina,Pilas,Sevilla,Paisaje agroforestal
+451,Dehesa de Santillan,Santillán,Pilas,Sevilla,Paisaje agroforestal
+452,Lopas,Dehesa de Lopaz,Umbrete,Sevilla,Paisaje agroforestal
+453,Dehesa de Chillas,Cortijo de Chilla,Villamanrique de la Condesa,Sevilla,Paisaje agroforestal
+453,Dehesa de Chillas,Cortijo de Chillas,Villamanrique de la Condesa,Sevilla,Paisaje agroforestal
+454,Dehesa de Gato,El Gato,Villamanrique de la Condesa,Sevilla,Paisaje agroforestal
+454,Dehesa de Gato,Gato,Villamanrique de la Condesa,Sevilla,Paisaje agroforestal
+455,Casa de Sierra,Casa Sierra,El Castillo de las Guardas,Sevilla,Paisaje asociado a la propiedad
+456,Valdíos,El Badío,El Castillo de las Guardas,Sevilla,Paisaje asociado a la propiedad
+457,Cañuelo,El Cañuelo,El Castillo de las Guardas,Sevilla,Paisaje hidrográfico
+458,La Suerte,La Suerte,El Castillo de las Guardas,Sevilla,Paisaje asociado a la propiedad
+459,Patronato,Patronato,El Castillo de las Guardas,Sevilla,Paisaje asociado a la propiedad
+460,Baldios,no identificado,El Garrobo,Sevilla,Paisaje asociado a la propiedad
+461,Mata del Amarillo,La Mata,Archidona,Málaga,Paisaje silvestre
+462,Dehesa del Trabuco,No aplica,Villanueva del Trabuco,Málaga,Paisaje agroforestal
+463,Puerto de los Migueles,no identificado,Villanueva del Trabuco,Málaga,Paisaje orográfico/topográfico
+464,Pozo del Román,Cortijo del Pozo del Román,Villanueva del Trabuco,Málaga,Paisaje hidrográfico
+465,Peñon de Solis,El Peñon,Villanueva del Trabuco,Málaga,Paisaje orográfico/topográfico
+466,Fuente de la Lana,Fuente de la Lana,Villanueva del Trabuco,Málaga,Paisaje hidrográfico
+467,La Loma,La Loma,Villanueva del Trabuco,Málaga,Paisaje orográfico/topográfico
+468,La Nava,Las Navas,Villanueva del Trabuco,Málaga,Paisaje agroforestal
+469,Rosa Alta,Rosa Alta,Villanueva del Trabuco,Málaga,No clasificable
+470,Marrojas,Marrojas,Algarinejo,Granada,Paisaje agroforestal
+471,Marrojas,Marrojas,Algarinejo,Granada,Paisaje agroforestal
+472,Marrojas,Marrojas,Algarinejo,Granada,Paisaje agroforestal
+473,Almonte,No aplica,Almonte,Huelva,No clasificable
+474,Almonte,No aplica,Almonte,Huelva,No clasificable
+475,Almonte,No aplica,Almonte,Huelva,No clasificable
+476,Almonte,No aplica,Almonte,Huelva,No clasificable
+477,Almonte,No aplica,Almonte,Huelva,No clasificable
+478,Almonte,No aplica,Almonte,Huelva,No clasificable
+479,Almonte,No aplica,Almonte,Huelva,No clasificable
+480,Almonte,No aplica,Almonte,Huelva,No clasificable
+481,Almonte,No aplica,Almonte,Huelva,No clasificable
+482,Almonte,No aplica,Almonte,Huelva,No clasificable
+483,Almonte,No aplica,Almonte,Huelva,No clasificable
+484,Hinojos,No aplica,Hinojos,Huelva,No clasificable
+485,Hinojos,No aplica,Hinojos,Huelva,No clasificable
+486,Hinojos,No aplica,Hinojos,Huelva,No clasificable
+487,Cartaya,No aplica,Cartaya,Huelva,No clasificable
+488,Moguer,No aplica,Moguer,Huelva,No clasificable
+489,Moguer,No aplica,Moguer,Huelva,No clasificable
+490,Moguer,No aplica,Moguer,Huelva,No clasificable
+491,Moguer,No aplica,Moguer,Huelva,No clasificable
+492,Moguer,No aplica,Moguer,Huelva,No clasificable
+493,Moguer,No aplica,Moguer,Huelva,No clasificable
+494,Moguer,No aplica,Moguer,Huelva,No clasificable
+495,Moguer,No aplica,Moguer,Huelva,No clasificable
+496,Aznalcazar,No aplica,Aznalcázar,Sevilla,No clasificable
+497,Aznalcazar,No aplica,Aznalcázar,Sevilla,No clasificable
+498,Aznalcazar,No aplica,Aznalcázar,Sevilla,No clasificable
+499,Aznalcazar,No aplica,Aznalcázar,Sevilla,No clasificable
+500,Aznalcazar,No aplica,Aznalcázar,Sevilla,No clasificable
+501,Bollullos,No aplica,Bollullos de la Mitación,Sevilla,No clasificable
+502,Villamanrique,No aplica,Villamanrique de la Condesa,Sevilla,No clasificable
+503,Villafranca,No aplica,Los Palacios y Villafranca,Sevilla,No clasificable
+504,Villafranca,No aplica,Los Palacios y Villafranca,Sevilla,No clasificable
+505,Utrera,No aplica,Utrera,Sevilla,No clasificable
+506,Utrera,No aplica,Utrera,Sevilla,No clasificable
+507,Utrera,No aplica,Utrera,Sevilla,No clasificable
+508,Utrera,No aplica,Utrera,Sevilla,No clasificable
+509,Utrera,No aplica,Utrera,Sevilla,No clasificable
+510,Carmona,No aplica,Carmona,Sevilla,No clasificable
+511,Carmona,No aplica,Carmona,Sevilla,No clasificable
+512,Carmona,No aplica,Carmona,Sevilla,No clasificable
+513,Coria,No aplica,Coria del Río,Sevilla,No clasificable
+514,Dos Hermanas,No aplica,Dos Hermanas,Sevilla,No clasificable
+515,Dos Hermanas,No aplica,Dos Hermanas,Sevilla,No clasificable
+516,Dos Hermanas,No aplica,Dos Hermanas,Sevilla,No clasificable
+517,Dos Hermanas,No aplica,Dos Hermanas,Sevilla,No clasificable
+518,Dos Hermanas,No aplica,Dos Hermanas,Sevilla,No clasificable
+519,Dos Hermanas,No aplica,Dos Hermanas,Sevilla,No clasificable
+520,Almonte,No aplica,Almonte,Huelva,No clasificable
+521,Hinojos,No aplica,Hinojos,Huelva,No clasificable
+522,Aznalcazar,No aplica,Aznalcázar,Sevilla,No clasificable
+523,Aznalcazar,No aplica,Aznalcázar,Sevilla,No clasificable
+524,Aznalcazar,No aplica,Aznalcázar,Sevilla,No clasificable
+525,Aznalcazar,No aplica,Aznalcázar,Sevilla,No clasificable
+526,Utrera,No aplica,Utrera,Sevilla,No clasificable
+527,Utrera,No aplica,Utrera,Sevilla,No clasificable
+528,Carmona,No aplica,Carmona,Sevilla,No clasificable
+529,Dos Hermanas,No aplica,Dos Hermanas,Sevilla,No clasificable
+530,Sevilla,No aplica,Sevilla,Sevilla,No clasificable
+531,Almonte,No aplica,Almonte,Huelva,No clasificable
+532,Almonte,No aplica,Almonte,Huelva,No clasificable
+533,Almonte,No aplica,Almonte,Huelva,No clasificable
+534,Almonte,No aplica,Almonte,Huelva,No clasificable
+535,Hinojos,No aplica,Hinojos,Huelva,No clasificable
+536,Hinojos,No aplica,Hinojos,Huelva,No clasificable
+537,Hinojos,No aplica,Hinojos,Huelva,No clasificable
+538,Hinojos,No aplica,Hinojos,Huelva,No clasificable
+539,Hinojos,No aplica,Hinojos,Huelva,No clasificable
+540,Hinojos,No aplica,Hinojos,Huelva,No clasificable
+541,Hinojos,No aplica,Hinojos,Huelva,No clasificable
+542,Hinojos,No aplica,Hinojos,Huelva,No clasificable
+543,Hinojos,No aplica,Hinojos,Huelva,No clasificable
+544,Manzanilla,No aplica,Manzanilla,Huelva,No clasificable
+545,Moguer,No aplica,Moguer,Huelva,No clasificable
+546,Moguer,No aplica,Moguer,Huelva,No clasificable
+547,Moguer,No aplica,Moguer,Huelva,No clasificable
+548,Moguer,No aplica,Moguer,Huelva,No clasificable
+549,Moguer,No aplica,Moguer,Huelva,No clasificable
+550,Moguer,No aplica,Moguer,Huelva,No clasificable
+551,Moguer,No aplica,Moguer,Huelva,No clasificable
+552,Moguer,No aplica,Moguer,Huelva,No clasificable
+553,Moguer,No aplica,Moguer,Huelva,No clasificable
+554,Moguer,No aplica,Moguer,Huelva,No clasificable
+555,Moguer,No aplica,Moguer,Huelva,No clasificable
+556,Moguer,No aplica,Moguer,Huelva,No clasificable
+557,Moguer,No aplica,Moguer,Huelva,No clasificable
+558,Moguer,No aplica,Moguer,Huelva,No clasificable
+559,Moguer,No aplica,Moguer,Huelva,No clasificable
+560,Dehesa de Gato,El Gato,Villamanrique de la Condesa,Sevilla,Paisaje agroforestal
+560,Dehesa de Gato,Gato,Villamanrique de la Condesa,Sevilla,Paisaje agroforestal
+561,Huevar,No aplica,Huévar,Sevilla,No clasificable
+562,Lopas,Dehesa de Lopaz,Umbrete,Sevilla,Paisaje agroforestal
+563,Umbrete,No aplica,Umbrete,Sevilla,No clasificable
+564,Umbrete,No aplica,Umbrete,Sevilla,No clasificable
+565,Utrera,No aplica,Utrera,Sevilla,No clasificable
+566,Utrera,No aplica,Utrera,Sevilla,No clasificable
+567,Utrera,No aplica,Utrera,Sevilla,No clasificable
+568,Utrera,No aplica,Utrera,Sevilla,No clasificable
+569,Utrera,No aplica,Utrera,Sevilla,No clasificable
+570,Utrera,No aplica,Utrera,Sevilla,No clasificable
+571,Utrera,No aplica,Utrera,Sevilla,No clasificable
+572,Utrera,No aplica,Utrera,Sevilla,No clasificable
+573,Utrera,No aplica,Utrera,Sevilla,No clasificable
+574,Utrera,No aplica,Utrera,Sevilla,No clasificable
+575,Carmona,No aplica,Carmona,Sevilla,No clasificable
+576,Carmona,No aplica,Carmona,Sevilla,No clasificable
+577,Carmona,No aplica,Carmona,Sevilla,No clasificable
+578,Carmona,No aplica,Carmona,Sevilla,No clasificable
+579,Carmona,No aplica,Carmona,Sevilla,No clasificable
+580,Carmona,No aplica,Carmona,Sevilla,No clasificable
+581,Carmona,No aplica,Carmona,Sevilla,No clasificable
+582,Arahal,No aplica,Arahal,Sevilla,No clasificable
+583,Dos Hermanas,No aplica,Dos Hermanas,Sevilla,No clasificable
+584,Almonte,No aplica,Almonte,Huelva,No clasificable
+585,Almonte,No aplica,Almonte,Huelva,No clasificable
+586,Almonte,No aplica,Almonte,Huelva,No clasificable
+587,Almonte,No aplica,Almonte,Huelva,No clasificable
+588,Almonte,No aplica,Almonte,Huelva,No clasificable
+589,Almonte,No aplica,Almonte,Huelva,No clasificable
+590,Almonte,No aplica,Almonte,Huelva,No clasificable
+591,Almonte,No aplica,Almonte,Huelva,No clasificable
+592,Almonte,No aplica,Almonte,Huelva,No clasificable
+593,Almonte,No aplica,Almonte,Huelva,No clasificable
+594,Almonte,No aplica,Almonte,Huelva,No clasificable
+595,Almonte,No aplica,Almonte,Huelva,No clasificable
+596,Almonte,No aplica,Almonte,Huelva,No clasificable
+597,Almonte,No aplica,Almonte,Huelva,No clasificable
+598,Almonte,No aplica,Almonte,Huelva,No clasificable
+599,Almonte,No aplica,Almonte,Huelva,No clasificable
+600,Almonte,No aplica,Almonte,Huelva,No clasificable
+601,Almonte,No aplica,Almonte,Huelva,No clasificable
+602,Almonte,No aplica,Almonte,Huelva,No clasificable
+603,Almonte,No aplica,Almonte,Huelva,No clasificable
+604,Bollullos,No aplica,Bollullos Par del Condado,Huelva,No clasificable
+605,Hinojos,No aplica,Hinojos,Huelva,No clasificable
+606,Rociana,No aplica,Rociana del Condado,Huelva,No clasificable
+607,Ayamonte,No aplica,Ayamonte,Huelva,No clasificable
+608,Ayamonte,No aplica,Ayamonte,Huelva,No clasificable
+609,Ayamonte,No aplica,Ayamonte,Huelva,No clasificable
+610,Ayamonte,No aplica,Ayamonte,Huelva,No clasificable
+611,Ayamonte,No aplica,Ayamonte,Huelva,No clasificable
+612,Ayamonte,No aplica,Ayamonte,Huelva,No clasificable
+613,Ayamonte,No aplica,Ayamonte,Huelva,No clasificable
+614,Ayamonte,No aplica,Ayamonte,Huelva,No clasificable
+615,Ayamonte,No aplica,Ayamonte,Huelva,No clasificable
+616,Ayamonte,No aplica,Ayamonte,Huelva,No clasificable
+617,Ayamonte,No aplica,Ayamonte,Huelva,No clasificable
+618,Ayamonte,No aplica,Ayamonte,Huelva,No clasificable
+619,Ayamonte,No aplica,Ayamonte,Huelva,No clasificable
+620,Ayamonte,No aplica,Ayamonte,Huelva,No clasificable
+621,Ayamonte,No aplica,Ayamonte,Huelva,No clasificable
+622,Cartaya,No aplica,Cartaya,Huelva,No clasificable
+623,Cartaya,No aplica,Cartaya,Huelva,No clasificable
+624,Lepe,No aplica,Lepe,Huelva,No clasificable
+625,Gibraleón,No aplica,Gibraleón,Huelva,No clasificable
+626,Moguer,No aplica,Moguer,Huelva,No clasificable
+627,Moguer,No aplica,Moguer,Huelva,No clasificable
+628,Moguer,No aplica,Moguer,Huelva,No clasificable
+629,Moguer,No aplica,Moguer,Huelva,No clasificable
+630,Moguer,No aplica,Moguer,Huelva,No clasificable
+631,Moguer,No aplica,Moguer,Huelva,No clasificable
+632,Moguer,No aplica,Moguer,Huelva,No clasificable
+633,Moguer,No aplica,Moguer,Huelva,No clasificable
+634,Moguer,No aplica,Moguer,Huelva,No clasificable
+635,Moguer,No aplica,Moguer,Huelva,No clasificable
+636,Gelo,Dehesa de Gelo,Benacazón,Sevilla,Paisaje agroforestal
+637,Dehesa de Robaina,Cerro de Robaina,Pilas,Sevilla,Paisaje agroforestal
+638,Umbrete,No aplica,Umbrete,Sevilla,No clasificable
+639,Utrera,No aplica,Utrera,Sevilla,No clasificable
+640,Utrera,No aplica,Utrera,Sevilla,No clasificable
+641,Utrera,No aplica,Utrera,Sevilla,No clasificable
+642,Utrera,No aplica,Utrera,Sevilla,No clasificable
+643,Utrera,No aplica,Utrera,Sevilla,No clasificable
+644,Utrera,No aplica,Utrera,Sevilla,No clasificable
+645,Utrera,No aplica,Utrera,Sevilla,No clasificable
+646,Utrera,No aplica,Utrera,Sevilla,No clasificable
+647,Utrera,No aplica,Utrera,Sevilla,No clasificable
+648,Utrera,No aplica,Utrera,Sevilla,No clasificable
+649,Utrera,No aplica,Utrera,Sevilla,No clasificable
+650,Utrera,No aplica,Utrera,Sevilla,No clasificable
+651,Utrera,No aplica,Utrera,Sevilla,No clasificable
+652,Utrera,No aplica,Utrera,Sevilla,No clasificable
+653,Utrera,No aplica,Utrera,Sevilla,No clasificable
+654,Utrera,No aplica,Utrera,Sevilla,No clasificable
+655,Utrera,No aplica,Utrera,Sevilla,No clasificable
+656,Utrera,No aplica,Utrera,Sevilla,No clasificable
+657,Utrera,No aplica,Utrera,Sevilla,No clasificable
+658,Utrera,No aplica,Utrera,Sevilla,No clasificable
+659,Utrera,No aplica,Utrera,Sevilla,No clasificable
+660,Utrera,No aplica,Utrera,Sevilla,No clasificable
+661,Utrera,No aplica,Utrera,Sevilla,No clasificable
+662,Utrera,No aplica,Utrera,Sevilla,No clasificable
+663,Utrera,No aplica,Utrera,Sevilla,No clasificable
+664,Utrera,No aplica,Utrera,Sevilla,No clasificable
+665,Utrera,No aplica,Utrera,Sevilla,No clasificable
+666,Utrera,No aplica,Utrera,Sevilla,No clasificable
+667,Utrera,No aplica,Utrera,Sevilla,No clasificable
+668,Utrera,No aplica,Utrera,Sevilla,No clasificable
+669,Utrera,No aplica,Utrera,Sevilla,No clasificable
+670,Carmona,No aplica,Carmona,Sevilla,No clasificable
+671,Alacala de Guadayra,No aplica,Alcalá de Guadaíra,Sevilla,No clasificable
+672,Alacala de Guadayra,No aplica,Alcalá de Guadaíra,Sevilla,No clasificable
+673,Dos Hermanas,No aplica,Dos Hermanas,Sevilla,No clasificable
+674,Dos Hermanas,No aplica,Dos Hermanas,Sevilla,No clasificable
+675,Palomares,No aplica,Palomares,Sevilla,No clasificable
+676,Sevilla,No aplica,Sevilla,Sevilla,No clasificable
+677,Burguillos,No aplica,Burguillos,Sevilla,No clasificable
+678,Burguillos,No aplica,Burguillos,Sevilla,No clasificable
+679,Burguillos,No aplica,Burguillos,Sevilla,No clasificable
+680,Cazalla,No aplica,Cazalla de la Sierra,Sevilla,No clasificable
+681,Cazalla,No aplica,Cazalla de la Sierra,Sevilla,No clasificable
+682,Cazalla,No aplica,Cazalla de la Sierra,Sevilla,No clasificable
+683,Constantina,No aplica,Constantina,Sevilla,No clasificable
+684,Constantina,No aplica,Constantina,Sevilla,No clasificable
+685,Constantina,No aplica,Constantina,Sevilla,No clasificable
+686,Constantina,No aplica,Constantina,Sevilla,No clasificable
+687,Constantina,No aplica,Constantina,Sevilla,No clasificable
+688,Constantina,No aplica,Constantina,Sevilla,No clasificable
+689,Constantina,No aplica,Constantina,Sevilla,No clasificable
+690,Constantina,No aplica,Constantina,Sevilla,No clasificable
+691,Constantina,No aplica,Constantina,Sevilla,No clasificable
+692,Constantina,No aplica,Constantina,Sevilla,No clasificable
+693,Constantina,No aplica,Constantina,Sevilla,No clasificable
+694,Guadalcanal,No aplica,Guadalcanal,Sevilla,No clasificable
+695,Guillena,No aplica,Guillena,Sevilla,No clasificable
+696,Brenes,No aplica,Brenes,Sevilla,No clasificable
+698,La Rinconada,no identificado,La Rinconada,Sevilla,Paisaje orográfico/topográfico
+699,La Rinconada,no identificado,La Rinconada,Sevilla,Paisaje orográfico/topográfico
+39,Coto de Venarrabal,No aplica,Benarrabá,Málaga,Paisaje asociado a la propiedad
+49,Puerto de Cedella,El Puerto,Sedella,Málaga,Paisaje orográfico/topográfico
+69,Breña del Água,Breña del Água,Grazalema,Cádiz,Paisaje orográfico/topográfico
+71,El Canchal,El Canchal,Prado del Rey,Cádiz,Paisaje orográfico/topográfico
+102,Garganta del Artillero,Arroyo del Artillero,Jerez de la Frontera,Cádiz,Paisaje agroforestal
+103,Dehesa de Fazana,Dehesa de Fasana,Jerez de la Frontera,Cádiz,Paisaje agroforestal
+104,Exes de Moracha,Los Ejes,Jimena de la Frontera,Cádiz,No clasificable
+111,Charco de los Furones,Dehesa de Charco de los Hurones,Jerez de la Frontera,Cádiz,Paisaje agroforestal
+159,Hinojos,No aplica,Hinojos,Huelva,No clasificable
+184,Villalba,No aplica,Villalba del Alcor,Huelva,No clasificable
+437,Lanchas,no identificado,Santa Olalla del Cala,Huelva,Paisaje orográfico/topográfico
+621,Villablanca,No aplica,Villablanca,Huelva,No clasificable
+623,Lepe,No aplica,Lepe,Huelva,No clasificable
+39,Algatosín,No aplica,Algatocín,Málaga,No clasificable
+69,Huertas de Benahoma,Benahoma,Grazalema,Cádiz,Paisaje agroforestal
+102,Garganta de las Palas,Arroyo de las Palas,Jerez de la Frontera,Cádiz,Paisaje hidrográfico
+103,Dehesa de Pasada Blanca,Dehesa de Pasada Blanca,Jerez de la Frontera,Cádiz,Paisaje agroforestal
+104,Granadilla,La Granadilla,Jimena de la Frontera,Cádiz,Paisaje silvestre
+111,La Umbría,La Umbría,Jerez de la Frontera,Cádiz,Paisaje orográfico/topográfico
+104,Cuesta de Huevo Duro,La Cuesta,Jimena de la Frontera,Cádiz,Paisaje orográfico/topográfico
+111,Dehesa de las Navas,Majada de las Navas,Jerez de la Frontera,Cádiz,Paisaje agroforestal
+104,Monte de la Gitana,Cueva de la Gitana,Jimena de la Frontera,Cádiz,Paisaje forestal
